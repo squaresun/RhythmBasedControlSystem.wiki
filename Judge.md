@@ -66,7 +66,7 @@ In order to make events acting with beats, you can define the functions that wou
 
 When the judging system start working, the miss checker function will be automatically bound by the setTimeout() function with fixed delay interval, which means Judge.prototype.missCheck will be called each time when the _current time = measuring point timing + miss cutoff_.
 If the player hasn't input on the current beat, a measure would be taken automatically and
-returns _measured result_ = 1.
+returns _measured result_ = 1 (i.e. **Miss**).
 
 > The reason of using a sequence of setTimeout() instead of one setInterval() is to prevent influence from the first delay of setInterval() called. In my approach, the previous delay time would be compensated on next delay time of using setTimeout().
 
