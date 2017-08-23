@@ -1,7 +1,6 @@
-# Judge
+** Judge is the system giving the result about player's input and calling the corresponding action. **
 
-** Judge is the system giving the result about player's input and calling the corresponding action.**
-** In other words, it knows _Is player following the beats?_. And it will gives the next action with respect to the _measurement_ **
+** In other words, it knows _Is player following the beats?_. And it will gives the next action with respect to the _measurement_. **
 
 ## Parameters
 Name|Unit|Description
