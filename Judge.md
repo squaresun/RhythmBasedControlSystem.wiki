@@ -12,11 +12,11 @@ Perfect cutoff|Milliseconds|Maximum time deviation which would be judged as **Pe
 Miss cutoff|Milliseconds|Minimum time deviation which would be judged as **Missed**
 Checkout maximum bars count|N/A|The maximum number of beats would checkout after current time stamp
 Event Action Invoker number|N/A|How many event action invoker object are needed
-###### If you still don't understand what does the parameter(s) means, don't worry, I will try to explain in the following sections. ######
+###### 😷If you still don't understand what does the parameter(s) means, don't worry, I will try to explain in the following sections. ######
 ---
 In general, the measurement function would be invoked by each time at:
-1. user input
-2. the time when player missed the beat (__miss checker__)
+1. user input⌨️
+2. the time when player missed the beat (__miss checker__)💔
 
 ###### ⚠︎You should define the event which is going to be invoked after the measurement. ######
 ###### ⚠︎The measurement should be working once the function Judge.prototype.startStopWatch() called. ######
@@ -32,7 +32,9 @@ Miss cutoff: Time duration between the starting point of **Miss** and measuring 
 
 [[images/1.png]]
 
-The measured result would be returned using the "measure" function in Judge. For example, when input is "Perfect", it returns 0. Similarly, when input is "Miss", it returns 1. The results between the timing of "Perfect" and "Miss" will be linear interpolated.
+The measured result would be returned using the **Judge.prototype.measure()** function in Judge. For example, when input is **Perfect**😀, it returns 0. Similarly, when input is **Miss**😟, it returns 1. The results between the timing of **Perfect** and **Miss** will be linear interpolated.
+
+---
 
 [[images/2.png]]
 
@@ -43,10 +45,9 @@ Beat interval is calculated by:
 ![f1]
 
 
-Notice that it should be, in general,
+🔆Notice that it should be, in general,
 
 ![f2]
-
 
 ## Checkout mechanism
 
@@ -56,9 +57,15 @@ Notice that it should be, in general,
 
 [[images/3.png]]
 
+In other words, _checkout maximum beats count_ is set to prevent player keeps input rapidly, without following the beats, and makes the game can't be continued. 
+
+> 😷You can try to set it to be 9999999 and inputs rapidly to see the result if you still can't imagine how important it is.
+
 ## Invoking event functions when measured
 
-In order to make events acting with beats, you can define the functions that would be automatically invoked after checkout. Those function should be attached on the **$gamePlayer.judge** object using **Judge.prototype.attachBeatEventListener()** and it will return the object of function listener that can be used to detach the attachment. Don't forget to bind the object that calls the attached function.
+#### In order to make events acting with beats, you can define the functions that would be automatically invoked after checkout. 
+
+Those function should be attached on the **$gamePlayer.judge** object using **Judge.prototype.attachBeatEventListener()** and it will return the object of function listener that can be used to detach the attachment. Don't forget to bind the object that calls the attached function.
 
 [[images/4.png]]
 
