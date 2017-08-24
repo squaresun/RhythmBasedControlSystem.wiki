@@ -30,11 +30,11 @@ Miss cutoff: Time duration between the starting point of **Miss** and measuring 
 
 ---
 
-//img1
+[[images/1.png]]
 
 The measured result would be returned using the "measure" function in Judge. For example, when input is "Perfect", it returns 0. Similarly, when input is "Miss", it returns 1. The results between the timing of "Perfect" and "Miss" will be linear interpolated.
 
-//img2
+[[images/2.png]]
 
 The above diagram shows the rundown of the periodic measures if _bar divisor_ = 4. __Bar divisor__ defines the number of beats in a bar, for example, if _bar divisor_ = 2, there would be one beat located on median timing of the bar and one beat located on the end of the bar. __Offset__ means the time gap before measuring started (Silence time of the song beginning). __Beat interval__ means the duration between beats and __bar interval__ means the duration of a bar.
 
@@ -54,13 +54,13 @@ Notice that it should be, in general,
 
 #### The following example shows the situation after 4 input measures at current time when _checkout maximum beats count_ = 2.
 
-//img3
+[[images/3.png]]
 
 ## Invoking event functions when measured
 
 In order to make events acting with beats, you can define the functions that would be automatically invoked after checkout. Those function should be attached on the **$gamePlayer.judge** object using **Judge.prototype.attachBeatEventListener()** and it will return the object of function listener that can be used to detach the attachment. Don't forget to bind the object that calls the attached function.
 
-//img4
+[[images/4.png]]
 
 ## Miss checker
 
