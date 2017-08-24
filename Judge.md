@@ -18,8 +18,8 @@ In general, the measurement function would be invoked by each time at:
 1. user input
 2. the time when player missed the beat (__miss checker__)
 
-###### You should define the event which is going to be invoked after the measurement. ######
-###### The measurement should be working once the function Judge.prototype.startStopWatch() called. ######
+###### ⚠︎You should define the event which is going to be invoked after the measurement. ######
+###### ⚠︎The measurement should be working once the function Judge.prototype.startStopWatch() called. ######
 
 ## Measuring mechanism
 Measuring points: Timing of each periodic beat. The player input timing should follow these beats (measuring points). 
