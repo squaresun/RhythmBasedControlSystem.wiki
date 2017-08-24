@@ -59,7 +59,7 @@ Beat interval is calculated by:
 
 In other words, _checkout maximum beats count_ is set to prevent player keeps input rapidly, without following the beats, and makes the game can't be continued. 
 
-> 😷You can try to set it to be 9999999 and inputs rapidly to see the result if you still can't imagine how important it is.
+> 😷You can start the game with its value being 9999999 and inputs rapidly to see the result if you still can't imagine how important it is.
 
 ## Invoking event functions when measured
 
