@@ -1,5 +1,3 @@
-# Event Action Invoker
-
 #### When you need the events act with the rhythm of the song, and you want to define a sequence of beats they act, event action invoker can do you a favour.
 
 [[images/img6.png]]
