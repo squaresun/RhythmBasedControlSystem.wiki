@@ -1,5 +1,3 @@
-# Input
-
 #### The input system handles the action with respect to the player's input. This system handles arrow keys input only.
 
 [[images/img5.png]]
