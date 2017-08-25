@@ -8,7 +8,7 @@
 
 ## Multiple Event Action Invoker
 
-#### The array of Event Action Invoker object is the member of class **Judge**. As default, one event action invoker object would be initialised when object Judge init. The length of Event Action Invoker array can be defined by parameter: Event Action Invoker number in Judge.
+#### The array of Event Action Invoker object is the member of class **Judge**. As default, at least one event action invoker object would be initialised when object Judge init. The length of Event Action Invoker array can be defined by parameter: Event Action Invoker number in Judge.
 
 The first Event Action Invoker object is a global timer, which means its timer will be started once the judge starts. And the following objects' timer in event action invoker array are started only when **EventActionInvoker.prototype.startTimer()** is called. So, for example, you can define the events start to act only when specified switches triggered.
 
