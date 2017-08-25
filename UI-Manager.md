@@ -16,4 +16,4 @@ You can define the UISpeed in range [1, 100], which determines the notes’ trav
 
 > ⚠️The images should stores in _/img/pictures/_
 
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=scaling=\frac{MissCutoff}{BeatInterval}\cdot\frac{408\cdotUISpeed}{64}\times100
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=scaling=\frac{MissCutoff}{BeatInterval}\cdot\frac{408\times{UISpeed}}{64}\times100
