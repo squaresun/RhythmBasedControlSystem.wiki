@@ -4,7 +4,7 @@
 
 > ⚠️UI Manager occupied the first _(1 + poolsize * 2)_ pictures in object: $gameScreen. If you want to show pictures, you should not use those id; or you can adjust the id.
 
-[[images/13.png]]
+[[images/img13.png]]
 
 The notes’ x-coordinate determined by the game player’s judge stopwatch time and the measure area picture scales with the miss cutoff point of judge, which means the it wouldn’t be a **Miss** when the note lies on the measure area picture.
 
