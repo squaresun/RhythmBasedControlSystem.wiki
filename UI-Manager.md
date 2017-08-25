@@ -2,7 +2,7 @@
 
 #### The UI Manager handles the **UI notes** movement and measure area placement. 
 
-> ⚠️UI Manager occupied the first _(𝟏 + 𝒑𝒐𝒐𝒍 𝒔𝒊𝒛𝒆 ∗ 𝟐)_ pictures in object: $gameScreen. If you want to show pictures, you should not use those id; or you can adjust the id.
+> ⚠️UI Manager occupied the first _(1 + poolsize * 2)_ pictures in object: $gameScreen. If you want to show pictures, you should not use those id; or you can adjust the id.
 
 [[images/13.png]]
 
