@@ -77,5 +77,11 @@ returns _measured result_ = 1 (i.e. **Miss**).
 
 > The reason of using a sequence of setTimeout() instead of one setInterval() is to prevent influence from the first delay of setInterval() called. In my approach, the previous delay time would be compensated on next delay time of using setTimeout().
 
+---
+
+Next Page:
+
+[Input](https://github.com/squaresun/RhythmBasedControlSystem/wiki/Input)
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=BeatInterval=\frac{60000}{BPM}\cdot\frac{4}{BarDivisor}
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=MissCutoff<\frac{BeatInterval}{2}
