@@ -10,4 +10,4 @@ The above state diagram shows how the system handles input.
 
 Next Page:
 
-https://github.com/squaresun/RhythmBasedControlSystem/wiki/EventActionInvoker
+https://github.com/squaresun/RhythmBasedControlSystem/wiki/Event-Action-Invoker
