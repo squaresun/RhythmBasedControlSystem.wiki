@@ -8,4 +8,10 @@ Also, let me know if this wiki missed something important or you're interested i
 
 ---
 
+Next Page: 
+
+[Next Page](https://github.com/squaresun/RhythmBasedControlSystem/wiki/Judge)
+
+---
+
 Author: Squaresun
