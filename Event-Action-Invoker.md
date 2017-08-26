@@ -45,3 +45,9 @@ The first argument is a time position array and the second argument is the funct
 And the above rundown would be:
 
 [[images/img12.png]]
+
+---
+
+Next Page:
+
+[UI Manager](https://github.com/squaresun/RhythmBasedControlSystem/wiki/UI-Manager)
